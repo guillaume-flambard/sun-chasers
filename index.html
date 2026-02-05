@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sun Chasers' Cafe - Tropical Beach Café | Koh Pha-Ngan</title>
-    <meta name="description" content="Sun Chasers' Cafe - Laid-back tropical beach café serving fresh cocktails, smoothies, breakfast & coffee in paradise. Backpacker-friendly vibes on Koh Pha-Ngan.">
+    <meta name="description"
+        content="Sun Chasers' Cafe - Laid-back tropical beach café serving fresh cocktails, smoothies, breakfast & coffee in paradise. Backpacker-friendly vibes on Koh Pha-Ngan.">
     <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Caveat:wght@400;500;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+
     <script>
         tailwind.config = {
             theme: {
@@ -40,315 +44,7 @@
         }
     </script>
     
-    <style>
-        /* Fade-in animation for hero overlay (legacy, keep for compatibility) */
-        @keyframes fade-in {
-            0% { opacity: 0; transform: translateY(10px); }
-            100% { opacity: 1; transform: translateY(0); }
-        }
-        .animate-fade-in {
-            animation: fade-in 1.2s ease-out both;
-        }
-        /* New fadeIn animation for hero overlay (modern gradient) */
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .animate-fadeIn {
-            animation: fadeIn 1s ease-out forwards;
-        }
-        body {
-            background: linear-gradient(135deg, #D2B48C 0%, #DEB887 25%, #F4A460 50%, #CD853F 75%, #D2B48C 100%);
-            background-attachment: fixed;
-            position: relative;
-        }
-        
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: 
-                url("data:image/svg+xml,%3Csvg viewBox='0 0 1024 1024' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='retro-film-grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='3' seed='42' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0.2 0.3 0.7 0 0 0.4 0.5 0.3 0 0 0.6 0.2 0.8 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23retro-film-grain)' opacity='0.12'/%3E%3C/svg%3E");
-            background-size: 512px 512px;
-            background-repeat: repeat;
-            opacity: 0.3;
-            mix-blend-mode: soft-light;
-            pointer-events: none;
-            z-index: 0;
-        }
-        
-        body::after {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: 
-                radial-gradient(circle at 8% 12%, rgba(56, 189, 248, 0.04) 0.2px, transparent 0.2px),
-                radial-gradient(circle at 23% 8%, rgba(156, 163, 175, 0.035) 0.15px, transparent 0.15px),
-                radial-gradient(circle at 45% 25%, rgba(168, 85, 247, 0.03) 0.25px, transparent 0.25px),
-                radial-gradient(circle at 67% 15%, rgba(236, 72, 153, 0.025) 0.18px, transparent 0.18px),
-                radial-gradient(circle at 89% 35%, rgba(56, 189, 248, 0.038) 0.22px, transparent 0.22px),
-                radial-gradient(circle at 12% 45%, rgba(156, 163, 175, 0.032) 0.16px, transparent 0.16px),
-                radial-gradient(circle at 34% 62%, rgba(168, 85, 247, 0.028) 0.24px, transparent 0.24px),
-                radial-gradient(circle at 56% 78%, rgba(236, 72, 153, 0.033) 0.19px, transparent 0.19px),
-                radial-gradient(circle at 78% 88%, rgba(56, 189, 248, 0.026) 0.21px, transparent 0.21px),
-                radial-gradient(circle at 91% 65%, rgba(156, 163, 175, 0.029) 0.17px, transparent 0.17px),
-                radial-gradient(circle at 15% 85%, rgba(168, 85, 247, 0.031) 0.23px, transparent 0.23px),
-                radial-gradient(circle at 38% 92%, rgba(236, 72, 153, 0.027) 0.2px, transparent 0.2px);
-            background-size: 
-                32px 32px, 28px 28px, 36px 36px, 24px 24px, 40px 40px,
-                26px 26px, 34px 34px, 30px 30px, 38px 38px, 22px 22px,
-                42px 42px, 20px 20px;
-            background-position: 
-                0 0, 8px 4px, 16px 12px, 24px 8px, 32px 20px,
-                4px 24px, 12px 32px, 20px 16px, 28px 28px, 36px 6px,
-                6px 36px, 14px 40px;
-            pointer-events: none;
-            z-index: 1;
-        }
-        
-        .grainy {
-            background-image: 
-                radial-gradient(circle at 25% 25%, rgba(251, 191, 36, 0.2) 0%, transparent 50%),
-                radial-gradient(circle at 75% 75%, rgba(56, 189, 248, 0.15) 0%, transparent 50%),
-                radial-gradient(circle at 50% 100%, rgba(251, 113, 133, 0.1) 0%, transparent 50%);
-        }
-        
-        .sand-noise {
-            background: 
-                linear-gradient(135deg, #D2B48C 0%, #DEB887 25%, #F4A460 50%, #CD853F 75%, #D2B48C 100%);
-            position: relative;
-        }
-        
-        .sand-noise::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-image: 
-                url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='1' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.4'/%3E%3C/svg%3E");
-            opacity: 0.6;
-            mix-blend-mode: multiply;
-            pointer-events: none;
-        }
-        
-        .sand-noise::after {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-image: 
-                url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter2'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.9' numOctaves='2' seed='1' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter2)' opacity='0.3'/%3E%3C/svg%3E");
-            opacity: 0.4;
-            mix-blend-mode: overlay;
-            pointer-events: none;
-        }
-        
-        .natural-sand {
-            position: relative;
-        }
-        
-        .doodle-sun {
-            animation: float 6s ease-in-out infinite;
-        }
-        
-        .doodle-fruit {
-            animation: bounce 4s ease-in-out infinite;
-        }
-        
-        @keyframes float {
-            0%, 100% { transform: translateY(0px) rotate(0deg); }
-            50% { transform: translateY(-10px) rotate(5deg); }
-        }
-        
-        @keyframes bounce {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-8px); }
-        }
-        
-        @keyframes fadeInUp {
-            from { 
-                opacity: 0; 
-                transform: translateY(60px) scale(0.95); 
-            }
-            to { 
-                opacity: 1; 
-                transform: translateY(0) scale(1); 
-            }
-        }
-        
-        @keyframes slideInFromLeft {
-            from { 
-                opacity: 0; 
-                transform: translateX(-100px) rotate(-5deg); 
-            }
-            to { 
-                opacity: 1; 
-                transform: translateX(0) rotate(0deg); 
-            }
-        }
-        
-        @keyframes slideInFromRight {
-            from { 
-                opacity: 0; 
-                transform: translateX(100px) rotate(5deg); 
-            }
-            to { 
-                opacity: 1; 
-                transform: translateX(0) rotate(0deg); 
-            }
-        }
-        
-        @keyframes zoomIn {
-            from { 
-                opacity: 0; 
-                transform: scale(0.8) rotateY(15deg); 
-            }
-            to { 
-                opacity: 1; 
-                transform: scale(1) rotateY(0deg); 
-            }
-        }
-        
-        @keyframes morphing {
-            0%, 100% { 
-                border-radius: 50% 30% 70% 40%; 
-                transform: rotate(0deg) scale(1);
-            }
-            25% { 
-                border-radius: 30% 70% 40% 50%; 
-                transform: rotate(90deg) scale(1.05);
-            }
-            50% { 
-                border-radius: 70% 40% 50% 30%; 
-                transform: rotate(180deg) scale(0.95);
-            }
-            75% { 
-                border-radius: 40% 50% 30% 70%; 
-                transform: rotate(270deg) scale(1.1);
-            }
-        }
-        
-        .animate-on-scroll {
-            opacity: 0;
-            transform: translateY(60px) scale(0.95);
-            transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        }
-        
-        .animate-on-scroll.animate {
-            opacity: 1;
-            transform: translateY(0) scale(1);
-        }
-        
-        .slide-left {
-            opacity: 0;
-            transform: translateX(-100px) rotate(-5deg);
-            transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        }
-        
-        .slide-left.animate {
-            opacity: 1;
-            transform: translateX(0) rotate(0deg);
-        }
-        
-        .slide-right {
-            opacity: 0;
-            transform: translateX(100px) rotate(5deg);
-            transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        }
-        
-        .slide-right.animate {
-            opacity: 1;
-            transform: translateX(0) rotate(0deg);
-        }
-        
-        .zoom-in {
-            opacity: 0;
-            transform: scale(0.8) rotateY(15deg);
-            transition: all 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-        }
-        
-        .zoom-in.animate {
-            opacity: 1;
-            transform: scale(1) rotateY(0deg);
-        }
-        
-        .morphing-blob {
-            animation: morphing 8s ease-in-out infinite;
-        }
-        
-        .glass-effect {
-            backdrop-filter: blur(20px);
-            background: rgba(255, 255, 255, 0.1);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
-        }
-        
-        .parallax-slow {
-            transform: translateZ(0);
-            will-change: transform;
-        }
-        
-        .hero-gradient {
-            background: linear-gradient(135deg, 
-                rgba(251, 191, 36, 0.1) 0%, 
-                rgba(56, 189, 248, 0.1) 25%, 
-                rgba(251, 113, 133, 0.1) 50%, 
-                rgba(168, 85, 247, 0.1) 75%, 
-                rgba(34, 197, 94, 0.1) 100%);
-            animation: gradient-shift 8s ease infinite;
-        }
-        
-        @keyframes gradient-shift {
-            0%, 100% { opacity: 0.1; }
-            50% { opacity: 0.2; }
-        }
-        
-        .handdrawn-border {
-            border-image: url("data:image/svg+xml,%3csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='m5,5 l90,0 l0,90 l-90,0 z' fill='none' stroke='%23A16207' stroke-width='2' stroke-dasharray='3,2'/%3e%3c/svg%3e") 30;
-        }
-        
-        .bg-white-80 {
-            position: relative;
-            background: rgba(255, 255, 255, 0.8);
-        }
-        
-        .bg-white-80::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-image: 
-                radial-gradient(circle at 10% 10%, rgba(245, 230, 211, 0.05) 0.3px, transparent 0.3px),
-                radial-gradient(circle at 30% 40%, rgba(234, 179, 8, 0.02) 0.2px, transparent 0.2px),
-                radial-gradient(circle at 70% 20%, rgba(245, 230, 211, 0.04) 0.25px, transparent 0.25px),
-                radial-gradient(circle at 90% 60%, rgba(245, 230, 211, 0.03) 0.4px, transparent 0.4px);
-            background-size: 
-                25px 25px,
-                20px 20px,
-                30px 30px,
-                22px 22px;
-            border-radius: inherit;
-            pointer-events: none;
-            z-index: 1;
-        }
-        
-        .bg-white-80 > * {
-            position: relative;
-            z-index: 2;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body class="font-handwritten text-vintage-brown natural-sand min-h-screen relative">
@@ -359,19 +55,40 @@
                 <div class="flex items-center gap-3">
                     <img src="assets/logo.jpg" alt="Sun Chasers' Cafe Logo" class="w-12 h-12 doodle-sun rounded-lg">
                     <div>
-                        <h1 class="font-surf text-3xl text-coconut-brown">Sun Chasers' Cafe</h1>
-                        <p class="font-casual text-sm text-vintage-brown/70">ซัน เชสเซอร์ คาเฟ่</p>
+                        <h1 class="font-surf text-3xl text-coconut-brown" data-translate="cafe-name">Sun Chasers' Cafe
+                        </h1>
+                        <p class="font-casual text-sm text-vintage-brown/70" data-translate="cafe-name-thai">ซัน
+                            เชสเซอร์ คาเฟ่</p>
                     </div>
                 </div>
-                
+
                 <div class="hidden md:flex items-center gap-6">
-                    <a href="#cocktails" class="font-casual text-lg hover:text-coral-pink transition-colors duration-300">🍹 Cocktails</a>
-                    <a href="#smoothies" class="font-casual text-lg hover:text-ocean-blue transition-colors duration-300">🥤 Smoothies</a>
-                    <a href="#gallery" class="font-casual text-lg hover:text-pineapple transition-colors duration-300">📸 Gallery</a>
-                    <a href="#breakfast" class="font-casual text-lg hover:text-sunset-orange transition-colors duration-300">🥞 Breakfast</a>
-                    <a href="#coffee" class="font-casual text-lg hover:text-coconut-brown transition-colors duration-300">☕ Coffee</a>
+                    <a href="#cocktails"
+                        class="font-casual text-lg hover:text-coral-pink transition-colors duration-300"
+                        data-translate="nav-cocktails">🍹 Cocktails</a>
+                    <a href="#smoothies"
+                        class="font-casual text-lg hover:text-ocean-blue transition-colors duration-300"
+                        data-translate="nav-smoothies">🥤 Smoothies</a>
+                    <a href="#gallery" class="font-casual text-lg hover:text-pineapple transition-colors duration-300"
+                        data-translate="nav-gallery">📸 Gallery</a>
+                    <a href="#breakfast"
+                        class="font-casual text-lg hover:text-sunset-orange transition-colors duration-300"
+                        data-translate="nav-breakfast">🥞 Breakfast</a>
+                    <a href="#coffee"
+                        class="font-casual text-lg hover:text-coconut-brown transition-colors duration-300"
+                        data-translate="nav-coffee">☕ Coffee</a>
+
+                    <!-- Language Selector -->
+                    <div class="relative">
+                        <select id="language-selector"
+                            class="bg-white/90 border border-amber-200 rounded-lg px-3 py-2 text-sm font-medium text-amber-800 focus:ring-2 focus:ring-amber-300 transition-all cursor-pointer">
+                            <option value="en">🇬🇧 EN</option>
+                            <option value="th">🇹🇭 ไทย</option>
+                            <option value="my">🇲🇲 မြန်မာ</option>
+                        </select>
+                    </div>
                 </div>
-                
+
                 <button class="md:hidden p-2 hamburger">
                     <div class="w-6 h-6 flex flex-col gap-1">
                         <span class="w-full h-0.5 bg-coconut-brown rounded transition-all duration-300"></span>
@@ -380,46 +97,63 @@
                     </div>
                 </button>
             </div>
-            
+
             <!-- Mobile Menu -->
-            <div class="mobile-menu hidden md:hidden absolute top-full left-0 right-0 bg-cream/95 backdrop-blur-md border-b-2 border-coconut-brown/20 shadow-lg">
+            <div
+                class="mobile-menu hidden md:hidden absolute top-full left-0 right-0 bg-cream/95 backdrop-blur-md border-b-2 border-coconut-brown/20 shadow-lg">
                 <div class="flex flex-col gap-4 p-6">
-                    <a href="#cocktails" class="font-casual text-lg hover:text-coral-pink transition-colors duration-300">🍹 Cocktails</a>
-                    <a href="#smoothies" class="font-casual text-lg hover:text-ocean-blue transition-colors duration-300">🥤 Smoothies</a>
-                    <a href="#gallery" class="font-casual text-lg hover:text-pineapple transition-colors duration-300">📸 Gallery</a>
-                    <a href="#breakfast" class="font-casual text-lg hover:text-sunset-orange transition-colors duration-300">🥞 Breakfast</a>
-                    <a href="#coffee" class="font-casual text-lg hover:text-coconut-brown transition-colors duration-300">☕ Coffee</a>
+                    <a href="#cocktails"
+                        class="font-casual text-lg hover:text-coral-pink transition-colors duration-300" data-translate="nav-cocktails">🍹
+                        Cocktails</a>
+                    <a href="#smoothies"
+                        class="font-casual text-lg hover:text-ocean-blue transition-colors duration-300" data-translate="nav-smoothies">🥤
+                        Smoothies</a>
+                    <a href="#gallery"
+                        class="font-casual text-lg hover:text-pineapple transition-colors duration-300" data-translate="nav-gallery">📸 Gallery</a>
+                    <a href="#breakfast"
+                        class="font-casual text-lg hover:text-sunset-orange transition-colors duration-300" data-translate="nav-breakfast">🥞
+                        Breakfast</a>
+                    <a href="#coffee"
+                        class="font-casual text-lg hover:text-coconut-brown transition-colors duration-300" data-translate="nav-coffee">☕ Coffee</a>
                 </div>
             </div>
         </nav>
     </header>
 
     <!-- Hero Section -->
-    <section class="relative h-screen w-full flex items-center justify-center bg-gradient-to-br from-[#f3d0a1] via-[#f0a561] to-[#de9654] overflow-hidden">
-  <!-- Textured photo overlay -->
-  <div class="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-soft-light"
-       style="background-image: url('/assets/background.jpg');"></div>
+    <section
+        class="relative h-screen w-full flex items-center justify-center bg-gradient-to-br from-[#f3d0a1] via-[#f0a561] to-[#de9654] overflow-hidden">
+        <!-- Textured photo overlay -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-30 mix-blend-soft-light"
+            style="background-image: url('/assets/background.jpg');"></div>
 
-  <!-- Gradient overlay for readability -->
-  <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+        <!-- Gradient overlay for readability -->
+        <div class="absolute inset-0 bg-black bg-opacity-30"></div>
 
-  <!-- Hero Content -->
-  <div class="relative z-10 text-center text-white px-6 max-w-3xl animate-fade-in">
-    <h1 class="text-5xl md:text-6xl font-extrabold drop-shadow-md">Welcome to Paradise</h1>
-    <p class="mt-4 text-xl italic font-light">Where every sip feels like vacation ✨</p>
-    <p class="mt-4 text-lg font-light">Chill vibes, fresh drinks & good food in our laid-back beach café.<br />
-      Perfect spot for backpackers, surfers & anyone chasing the sun! 🌴</p>
+        <!-- Hero Content -->
+        <div class="relative z-10 text-center text-white px-6 max-w-3xl animate-fade-in">
+            <h1 class="text-5xl md:text-6xl font-extrabold drop-shadow-md" data-translate="hero-title">Welcome to
+                Paradise</h1>
+            <p class="mt-4 text-xl italic font-light" data-translate="hero-subtitle">Where every sip feels like vacation
+                ✨</p>
+            <p class="mt-4 text-lg font-light" data-translate="hero-description">Chill vibes, fresh drinks & good food
+                in our laid-back beach café.<br />
+                Perfect spot for backpackers, surfers & anyone chasing the sun! 🌴</p>
 
-    <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-      <button class="px-6 py-3 rounded-full bg-[#f57f4b] hover:bg-[#e96d36] text-white shadow-md transition-all duration-300">
-        🍹 Tropical Cocktails
-      </button>
-      <button class="px-6 py-3 rounded-full bg-white bg-opacity-20 backdrop-blur hover:bg-opacity-30 text-white shadow-md transition-all duration-300">
-        🥥 Fresh Smoothies
-      </button>
-    </div>
-  </div>
-</section>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                <button
+                    class="px-6 py-3 rounded-full bg-[#f57f4b] hover:bg-[#e96d36] text-white shadow-md transition-all duration-300"
+                    data-translate="btn-cocktails">
+                    🍹 Tropical Cocktails
+                </button>
+                <button
+                    class="px-6 py-3 rounded-full bg-white bg-opacity-20 backdrop-blur hover:bg-opacity-30 text-white shadow-md transition-all duration-300"
+                    data-translate="btn-smoothies">
+                    🥥 Fresh Smoothies
+                </button>
+            </div>
+        </div>
+    </section>
 
     <!-- About Section -->
     <section class="py-16 px-6 bg-cream/50 backdrop-blur-sm">
@@ -427,40 +161,44 @@
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div class="relative slide-left">
                     <div class="bg-white-80 p-8 rounded-3xl shadow-xl border-2 border-coconut-brown/20">
-                        <h3 class="font-surf text-4xl text-coconut-brown mb-6">Our Vibe 🌊</h3>
-                        <p class="font-handwritten text-lg text-vintage-brown leading-relaxed mb-4">
-                            Located on beautiful Thong Sai Road in Ban Tai, we're your go-to spot for 
+                        <h3 class="font-surf text-4xl text-coconut-brown mb-6" data-translate="about-title">Our Vibe 🌊
+                        </h3>
+                        <p class="font-handwritten text-lg text-vintage-brown leading-relaxed mb-4"
+                            data-translate="about-text1">
+                            Located on beautiful Thong Sai Road in Ban Tai, we're your go-to spot for
                             amazing coffee, fresh smoothies, and chill island vibes.
                         </p>
-                        <p class="font-handwritten text-lg text-vintage-brown leading-relaxed">
-                            Whether you're starting your day with breakfast, cooling down with a smoothie, 
+                        <p class="font-handwritten text-lg text-vintage-brown leading-relaxed"
+                            data-translate="about-text2">
+                            Whether you're starting your day with breakfast, cooling down with a smoothie,
                             or watching the sunset with a cocktail - we've got you covered! 🌅
                         </p>
-                        
+
                         <div class="mt-6 space-y-3">
                             <div class="flex items-center gap-3">
                                 <span class="text-2xl">🏄‍♂️</span>
-                                <span class="font-casual text-lg">Surfer & Backpacker Friendly</span>
+                                <span class="font-casual text-lg" data-translate="about-feature-1">Surfer & Backpacker Friendly</span>
                             </div>
                             <div class="flex items-center gap-3">
                                 <span class="text-2xl">🌱</span>
-                                <span class="font-casual text-lg">Fresh Local Ingredients</span>
+                                <span class="font-casual text-lg" data-translate="about-feature-2">Fresh Local Ingredients</span>
                             </div>
                             <div class="flex items-center gap-3">
                                 <span class="text-2xl">🌴</span>
-                                <span class="font-casual text-lg">Chill Beach Atmosphere</span>
+                                <span class="font-casual text-lg" data-translate="about-feature-3">Chill Beach Atmosphere</span>
                             </div>
                         </div>
                     </div>
-                    
+
                     <!-- Doodle elements around the box -->
                     <div class="absolute -top-3 -right-3 text-3xl doodle-fruit">🥭</div>
                     <div class="absolute -bottom-3 -left-3 text-3xl doodle-sun">🌺</div>
                 </div>
-                
+
                 <div class="space-y-6 slide-right">
                     <div class="bg-gradient-to-br from-ocean-blue/20 to-surf-teal/20 p-8 rounded-3xl">
-                        <h4 class="font-surf text-3xl text-coconut-brown mb-4">Come Hang With Us! 📍</h4>
+                        <h4 class="font-surf text-3xl text-coconut-brown mb-4" data-translate="contact-title">Come Hang
+                            With Us! 📍</h4>
                         <div class="space-y-4 font-handwritten text-lg">
                             <p class="flex items-start gap-2">
                                 <span class="text-xl">📍</span>
@@ -472,26 +210,29 @@
                             </p>
                             <p class="flex items-center gap-2">
                                 <span class="text-xl">⏰</span>
-                                <span>Daily 6AM - 10PM</span>
+                                <span>Daily 9AM - 5PM</span>
                             </p>
                         </div>
                     </div>
-                    
+
                     <!-- Google Maps Embed -->
                     <div class="bg-white/70 p-6 rounded-3xl shadow-lg border-2 border-coconut-brown/20">
-                        <h4 class="font-surf text-2xl text-coconut-brown mb-4 text-center">Find Us on the Map 🗺️</h4>
+                        <h4 class="font-surf text-2xl text-coconut-brown mb-4 text-center" data-translate="about-map-title">Find Us on the Map 🗺️</h4>
                         <div class="relative w-full h-64 rounded-2xl overflow-hidden shadow-md">
-                           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3933.041148922243!2d100.05894837622634!3d9.677525290412039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3054fd0067fa1607%3A0x38d90ce057a0f957!2sSun%20Chasers%E2%80%99Cafe!5e0!3m2!1sfr!2sth!4v1754188340538!5m2!1sfr!2sth" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3933.041148922243!2d100.05894837622634!3d9.677525290412039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3054fd0067fa1607%3A0x38d90ce057a0f957!2sSun%20Chasers%E2%80%99Cafe!5e0!3m2!1sfr!2sth!4v1754188340538!5m2!1sfr!2sth"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
                         </div>
-                        <p class="font-handwritten text-sm text-vintage-brown/70 text-center mt-3">
-                            🏄‍♂️ Just a short walk from the beach! Perfect spot to fuel up before or after your adventures 🌊
+                        <p class="font-handwritten text-sm text-vintage-brown/70 text-center mt-3" data-translate="about-map-desc">
+                            🏄‍♂️ Just a short walk from the beach! Perfect spot to fuel up before or after your
+                            adventures 🌊
                         </p>
                         <div class="text-center mt-4">
-                            <a href="https://maps.app.goo.gl/A2UCxtn9eSzbdMH96" 
-                               target="_blank" 
-                               rel="noopener noreferrer"
-                               class="inline-flex items-center gap-2 bg-palm-green hover:bg-palm-green/80 text-white px-4 py-2 rounded-full font-casual text-sm shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-300">
-                                📍 Open in Google Maps
+                            <a href="https://maps.app.goo.gl/A2UCxtn9eSzbdMH96" target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-flex items-center gap-2 bg-palm-green hover:bg-palm-green/80 text-white px-4 py-2 rounded-full font-casual text-sm shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-300">
+                                <span data-translate="about-map-button">📍 Open in Google Maps</span>
                             </a>
                         </div>
                     </div>
@@ -506,53 +247,56 @@
             <div class="text-center mb-16 relative animate-on-scroll">
                 <div class="absolute -top-5 left-1/4 text-4xl doodle-fruit opacity-40">🍹</div>
                 <div class="absolute -top-3 right-1/4 text-3xl doodle-fruit opacity-40">🥥</div>
-                
-                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4">
+
+                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4" data-translate="cocktails-title">
                     Tropical Cocktails
                 </h2>
-                <p class="font-casual text-2xl text-vintage-brown/70">
+                <p class="font-casual text-2xl text-vintage-brown/70" data-translate="cocktails-subtitle">
                     Sunset-worthy sips & island vibes 🌅
                 </p>
             </div>
-            
+
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Cocktail Cards -->
-                <div class="bg-white-80 backdrop-blur-sm p-6 rounded-3xl shadow-lg border-2 border-coral-pink/20 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 zoom-in glass-effect">
+                <div
+                    class="bg-white-80 backdrop-blur-sm p-6 rounded-3xl shadow-lg border-2 border-coral-pink/20 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 zoom-in glass-effect">
                     <div class="text-center mb-4">
                         <div class="text-4xl mb-2">🍹</div>
-                        <h3 class="font-surf text-2xl text-coconut-brown">Tropical Paradise</h3>
+                        <h3 class="font-surf text-2xl text-coconut-brown" data-translate="cocktail-1-name">Tropical Paradise</h3>
                     </div>
                     <p class="font-handwritten text-vintage-brown/80 text-center mb-4">
-                        Rum, pineapple, coconut & lime - pure island magic!
+                        <span data-translate="cocktail-1-desc">Rum, pineapple, coconut & lime - pure island magic!</span>
                     </p>
                     <div class="text-center">
-                        <span class="font-casual text-2xl text-coral-pink font-bold">280฿</span>
+                        <span class="font-casual text-2xl text-coral-pink font-bold">120฿</span>
                     </div>
                 </div>
-                
-                <div class="bg-white-80 backdrop-blur-sm p-6 rounded-3xl shadow-lg border-2 border-ocean-blue/20 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 zoom-in glass-effect" style="animation-delay: 0.2s;">
+
+                <div class="bg-white-80 backdrop-blur-sm p-6 rounded-3xl shadow-lg border-2 border-ocean-blue/20 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 zoom-in glass-effect"
+                    style="animation-delay: 0.2s;">
                     <div class="text-center mb-4">
                         <div class="text-4xl mb-2">🥥</div>
-                        <h3 class="font-surf text-2xl text-coconut-brown">Coconut Mojito</h3>
+                        <h3 class="font-surf text-2xl text-coconut-brown" data-translate="cocktail-2-name">Coconut Mojito</h3>
                     </div>
                     <p class="font-handwritten text-vintage-brown/80 text-center mb-4">
-                        Fresh mint, lime, coconut water & white rum
+                        <span data-translate="cocktail-2-desc">Fresh mint, lime, coconut water & white rum</span>
                     </p>
                     <div class="text-center">
-                        <span class="font-casual text-2xl text-ocean-blue font-bold">260฿</span>
+                        <span class="font-casual text-2xl text-ocean-blue font-bold">120฿</span>
                     </div>
                 </div>
-                
-                <div class="bg-white-80 backdrop-blur-sm p-6 rounded-3xl shadow-lg border-2 border-pineapple/20 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 zoom-in glass-effect" style="animation-delay: 0.4s;">
+
+                <div class="bg-white-80 backdrop-blur-sm p-6 rounded-3xl shadow-lg border-2 border-pineapple/20 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 zoom-in glass-effect"
+                    style="animation-delay: 0.4s;">
                     <div class="text-center mb-4">
                         <div class="text-4xl mb-2">🌅</div>
-                        <h3 class="font-surf text-2xl text-coconut-brown">Sunset Punch</h3>
+                        <h3 class="font-surf text-2xl text-coconut-brown" data-translate="cocktail-3-name">Sunset Punch</h3>
                     </div>
                     <p class="font-handwritten text-vintage-brown/80 text-center mb-4">
-                        Passion fruit, mango, vodka & a splash of sunshine
+                        <span data-translate="cocktail-3-desc">Passion fruit, mango, vodka & a splash of sunshine</span>
                     </p>
                     <div class="text-center">
-                        <span class="font-casual text-2xl text-sunset-orange font-bold">300฿</span>
+                        <span class="font-casual text-2xl text-sunset-orange font-bold">120฿</span>
                     </div>
                 </div>
             </div>
@@ -565,49 +309,53 @@
             <div class="text-center mb-16 relative">
                 <div class="absolute -top-5 left-1/3 text-4xl doodle-fruit opacity-40">🥤</div>
                 <div class="absolute -top-3 right-1/3 text-3xl doodle-fruit opacity-40">🍓</div>
-                
-                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4">
+
+                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4" data-translate="smoothies-title">
                     Fresh Smoothies
                 </h2>
-                <p class="font-casual text-2xl text-vintage-brown/70">
+                <p class="font-casual text-2xl text-vintage-brown/70" data-translate="smoothies-subtitle">
                     Tropical fruits blended to perfection 🌿
                 </p>
             </div>
-            
+
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-gradient-to-br from-pineapple/20 to-sunset-orange/20 p-6 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 zoom-in glass-effect">
+                <div
+                    class="bg-gradient-to-br from-pineapple/20 to-sunset-orange/20 p-6 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 zoom-in glass-effect">
                     <div class="text-center">
                         <div class="text-3xl mb-3">🍍</div>
-                        <h3 class="font-surf text-xl text-coconut-brown mb-2">Pineapple Power</h3>
-                        <p class="font-handwritten text-sm text-vintage-brown/80 mb-3">Fresh pineapple & coconut</p>
+                        <h3 class="font-surf text-xl text-coconut-brown mb-2" data-translate="smoothie-pineapple-name">Pineapple Power</h3>
+                        <p class="font-handwritten text-sm text-vintage-brown/80 mb-3" data-translate="smoothie-pineapple-desc">Fresh pineapple & coconut</p>
                         <span class="font-casual text-xl text-pineapple font-bold">80฿</span>
                     </div>
                 </div>
-                
-                <div class="bg-gradient-to-br from-coral-pink/20 to-sunset-orange/20 p-6 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 zoom-in glass-effect" style="animation-delay: 0.1s;">
+
+                <div class="bg-gradient-to-br from-coral-pink/20 to-sunset-orange/20 p-6 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 zoom-in glass-effect"
+                    style="animation-delay: 0.1s;">
                     <div class="text-center">
                         <div class="text-3xl mb-3">🍓</div>
-                        <h3 class="font-surf text-xl text-coconut-brown mb-2">Berry Bliss</h3>
-                        <p class="font-handwritten text-sm text-vintage-brown/80 mb-3">Strawberry & pineapple</p>
-                        <span class="font-casual text-xl text-coral-pink font-bold">90฿</span>
+                        <h3 class="font-surf text-xl text-coconut-brown mb-2" data-translate="smoothie-berry-name">Berry Bliss</h3>
+                        <p class="font-handwritten text-sm text-vintage-brown/80 mb-3" data-translate="smoothie-berry-desc">Strawberry & pineapple</p>
+                        <span class="font-casual text-xl text-coral-pink font-bold">80฿</span>
                     </div>
                 </div>
-                
-                <div class="bg-gradient-to-br from-sunset-orange/20 to-pineapple/20 p-6 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 zoom-in glass-effect" style="animation-delay: 0.2s;">
+
+                <div class="bg-gradient-to-br from-sunset-orange/20 to-pineapple/20 p-6 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 zoom-in glass-effect"
+                    style="animation-delay: 0.2s;">
                     <div class="text-center">
                         <div class="text-3xl mb-3">🥭</div>
-                        <h3 class="font-surf text-xl text-coconut-brown mb-2">Mango Magic</h3>
-                        <p class="font-handwritten text-sm text-vintage-brown/80 mb-3">Fresh mango smoothie</p>
-                        <span class="font-casual text-xl text-sunset-orange font-bold">100฿</span>
+                        <h3 class="font-surf text-xl text-coconut-brown mb-2" data-translate="smoothie-mango-name">Mango Magic</h3>
+                        <p class="font-handwritten text-sm text-vintage-brown/80 mb-3" data-translate="smoothie-mango-desc">Fresh mango smoothie</p>
+                        <span class="font-casual text-xl text-sunset-orange font-bold">80฿</span>
                     </div>
                 </div>
-                
-                <div class="bg-gradient-to-br from-ocean-blue/20 to-surf-teal/20 p-6 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 zoom-in glass-effect" style="animation-delay: 0.3s;">
+
+                <div class="bg-gradient-to-br from-ocean-blue/20 to-surf-teal/20 p-6 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-300 zoom-in glass-effect"
+                    style="animation-delay: 0.3s;">
                     <div class="text-center">
                         <div class="text-3xl mb-3">🌊</div>
-                        <h3 class="font-surf text-xl text-coconut-brown mb-2">Ocean Bowl</h3>
-                        <p class="font-handwritten text-sm text-vintage-brown/80 mb-3">Acai bowl with fruits</p>
-                        <span class="font-casual text-xl text-ocean-blue font-bold">180฿</span>
+                        <h3 class="font-surf text-xl text-coconut-brown mb-2" data-translate="smoothie-ocean-name">Ocean Bowl</h3>
+                        <p class="font-handwritten text-sm text-vintage-brown/80 mb-3" data-translate="smoothie-ocean-desc">Acai bowl with fruits</p>
+                        <span class="font-casual text-xl text-ocean-blue font-bold">80฿</span>
                     </div>
                 </div>
             </div>
@@ -620,86 +368,113 @@
             <div class="text-center mb-16 relative">
                 <div class="absolute -top-5 left-1/4 text-4xl doodle-fruit opacity-40">📸</div>
                 <div class="absolute -top-3 right-1/4 text-3xl doodle-sun opacity-40">🌈</div>
-                
-                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4">
+
+                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4" data-translate="gallery-title">
                     Gallery
                 </h2>
-                <p class="font-casual text-2xl text-vintage-brown/70">
+                <p class="font-casual text-2xl text-vintage-brown/70" data-translate="gallery-subtitle">
                     Taste the beauty & share the vibes 📱
                 </p>
             </div>
-            
+
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Featured Gallery Items with Product Photos -->
-                <div class="group relative bg-white-80 backdrop-blur-sm rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 zoom-in">
+                <div
+                    class="group relative bg-white-80 backdrop-blur-sm rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 zoom-in">
                     <div class="aspect-square overflow-hidden">
-                        <img src="assets/products/caramel.jpg" alt="Caramel Macchiato at Sun Chasers' Cafe" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy">
+                        <img src="assets/products/caramel.jpg" alt="Caramel Macchiato at Sun Chasers' Cafe"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            loading="lazy">
                     </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-coconut-brown/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                        <h3 class="font-surf text-xl mb-2">Caramel Macchiato</h3>
-                        <p class="font-handwritten text-sm opacity-90">Sweet layers of coffee perfection ☕</p>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-coconut-brown/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-surf text-xl mb-2" data-translate="gallery-caramel-name">Caramel Macchiato</h3>
+                        <p class="font-handwritten text-sm opacity-90" data-translate="gallery-caramel-desc">Sweet layers of coffee perfection ☕</p>
                     </div>
                 </div>
-                
-                <div class="group relative bg-white-80 backdrop-blur-sm rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 zoom-in" style="animation-delay: 0.2s;">
+
+                <div class="group relative bg-white-80 backdrop-blur-sm rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 zoom-in"
+                    style="animation-delay: 0.2s;">
                     <div class="aspect-square overflow-hidden">
-                        <img src="assets/products/late.jpg" alt="Iced Latte at Sun Chasers' Cafe" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy">
+                        <img src="assets/products/late.jpg" alt="Iced Latte at Sun Chasers' Cafe"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            loading="lazy">
                     </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-ocean-blue/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                        <h3 class="font-surf text-xl mb-2">Iced Latte</h3>
-                        <p class="font-handwritten text-sm opacity-90">Cool coffee bliss for hot island days 🧊</p>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-ocean-blue/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-surf text-xl mb-2" data-translate="gallery-latte-name">Iced Latte</h3>
+                        <p class="font-handwritten text-sm opacity-90" data-translate="gallery-latte-desc">Cool coffee bliss for hot island days 🧊</p>
                     </div>
                 </div>
-                
-                <div class="group relative bg-white-80 backdrop-blur-sm rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 zoom-in" style="animation-delay: 0.4s;">
+
+                <div class="group relative bg-white-80 backdrop-blur-sm rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 zoom-in"
+                    style="animation-delay: 0.4s;">
                     <div class="aspect-square overflow-hidden">
-                        <img src="assets/products/lemon.jpg" alt="Honey Lemon Tea at Sun Chasers' Cafe" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" loading="lazy">
+                        <img src="assets/products/lemon.jpg" alt="Honey Lemon Tea at Sun Chasers' Cafe"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            loading="lazy">
                     </div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-pineapple/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                    <div class="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                        <h3 class="font-surf text-xl mb-2">Honey Lemon Tea</h3>
-                        <p class="font-handwritten text-sm opacity-90">Refreshing citrus with a tropical twist 🍋</p>
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-pineapple/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-6 text-white transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        <h3 class="font-surf text-xl mb-2" data-translate="gallery-honey-lemon-name">Honey Lemon Tea</h3>
+                        <p class="font-handwritten text-sm opacity-90" data-translate="gallery-honey-lemon-desc">Refreshing citrus with a tropical twist 🍋</p>
                     </div>
                 </div>
-                
+
                 <!-- Additional Gallery Placeholders with Tropical Vibes -->
-                <div class="group relative bg-gradient-to-br from-coral-pink/20 to-sunset-orange/20 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 flex items-center justify-center zoom-in" style="animation-delay: 0.6s;">
+                <div class="group relative bg-gradient-to-br from-coral-pink/20 to-sunset-orange/20 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 flex items-center justify-center zoom-in"
+                    style="animation-delay: 0.6s;">
                     <div class="text-center p-8">
                         <div class="text-6xl mb-4 doodle-fruit">🌺</div>
-                        <h3 class="font-surf text-xl text-coconut-brown mb-2">Beach Vibes</h3>
-                        <p class="font-handwritten text-sm text-vintage-brown/70">Perfect spot for your morning coffee ritual</p>
+                        <h3 class="font-surf text-xl text-coconut-brown mb-2" data-translate="gallery-beach-vibes-name">Beach Vibes</h3>
+                        <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="gallery-beach-vibes-desc">Perfect spot for your morning coffee
+                            ritual</p>
                     </div>
                 </div>
-                
-                <div class="group relative bg-gradient-to-br from-ocean-blue/20 to-surf-teal/20 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 flex items-center justify-center zoom-in" style="animation-delay: 0.8s;">
+
+                <div class="group relative bg-gradient-to-br from-ocean-blue/20 to-surf-teal/20 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 flex items-center justify-center zoom-in"
+                    style="animation-delay: 0.8s;">
                     <div class="text-center p-8">
                         <div class="text-6xl mb-4 doodle-sun">🌅</div>
-                        <h3 class="font-surf text-xl text-coconut-brown mb-2">Sunrise Sessions</h3>
-                        <p class="font-handwritten text-sm text-vintage-brown/70">Start your day with the island's best coffee</p>
+                        <h3 class="font-surf text-xl text-coconut-brown mb-2" data-translate="gallery-sunrise-name">Sunrise Sessions</h3>
+                        <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="gallery-sunrise-desc">Start your day with the island's best
+                            coffee</p>
                     </div>
                 </div>
-                
-                <div class="group relative bg-gradient-to-br from-palm-green/20 to-pineapple/20 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 flex items-center justify-center zoom-in" style="animation-delay: 1s;">
+
+                <div class="group relative bg-gradient-to-br from-palm-green/20 to-pineapple/20 rounded-3xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 flex items-center justify-center zoom-in"
+                    style="animation-delay: 1s;">
                     <div class="text-center p-8">
                         <div class="text-6xl mb-4 doodle-fruit">🌴</div>
-                        <h3 class="font-surf text-xl text-coconut-brown mb-2">Island Life</h3>
-                        <p class="font-handwritten text-sm text-vintage-brown/70">Where every moment feels like vacation</p>
+                        <h3 class="font-surf text-xl text-coconut-brown mb-2" data-translate="gallery-island-life-name">Island Life</h3>
+                        <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="gallery-island-life-desc">Where every moment feels like vacation
+                        </p>
                     </div>
                 </div>
             </div>
-            
+
             <!-- Social Call to Action -->
             <div class="text-center mt-16">
-                <h3 class="font-surf text-3xl text-coconut-brown mb-4">Share Your Sun Chasers' Moment! 📱</h3>
-                <p class="font-handwritten text-lg text-vintage-brown/80 mb-6 max-w-2xl mx-auto">
+                <h3 class="font-surf text-3xl text-coconut-brown mb-4" data-translate="gallery-social-title">Share Your Sun Chasers' Moment! 📱</h3>
+                <p class="font-handwritten text-lg text-vintage-brown/80 mb-6 max-w-2xl mx-auto" data-translate="gallery-social-desc">
                     Tag us @sun.chasers.cafe in your photos and become part of our tropical family! 🌺
                 </p>
                 <div class="flex justify-center gap-4 flex-wrap">
-                    <span class="bg-coral-pink/20 text-coconut-brown px-4 py-2 rounded-full font-casual text-sm">#SunChasersCafe</span>
-                    <span class="bg-ocean-blue/20 text-coconut-brown px-4 py-2 rounded-full font-casual text-sm">#KohPhanganCoffee</span>
-                    <span class="bg-pineapple/20 text-coconut-brown px-4 py-2 rounded-full font-casual text-sm">#IslandVibes</span>
+                    <span
+                        class="bg-coral-pink/20 text-coconut-brown px-4 py-2 rounded-full font-casual text-sm" data-translate="gallery-hashtag-1">#SunChasersCafe</span>
+                    <span
+                        class="bg-ocean-blue/20 text-coconut-brown px-4 py-2 rounded-full font-casual text-sm" data-translate="gallery-hashtag-2">#KohPhanganCoffee</span>
+                    <span
+                        class="bg-pineapple/20 text-coconut-brown px-4 py-2 rounded-full font-casual text-sm" data-translate="gallery-hashtag-3">#IslandVibes</span>
                 </div>
             </div>
         </div>
@@ -711,70 +486,76 @@
             <div class="text-center mb-16 relative animate-on-scroll">
                 <div class="absolute -top-5 left-1/4 text-4xl doodle-fruit opacity-40">🥞</div>
                 <div class="absolute -top-3 right-1/4 text-3xl doodle-fruit opacity-40">🍳</div>
-                
-                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4">
+
+                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4" data-translate="breakfast-title">
                     Breakfast & Brunch
                 </h2>
-                <p class="font-casual text-2xl text-vintage-brown/70">
+                <p class="font-casual text-2xl text-vintage-brown/70" data-translate="breakfast-subtitle">
                     Start your day the island way 🌺
                 </p>
             </div>
-            
+
             <div class="grid md:grid-cols-2 gap-8">
                 <div class="bg-white/70 p-8 rounded-3xl shadow-lg border-2 border-pineapple/30 slide-left glass-effect">
-                    <h3 class="font-surf text-3xl text-coconut-brown mb-6 text-center">🍳 Hearty Plates</h3>
+                    <h3 class="font-surf text-3xl text-coconut-brown mb-6 text-center" data-translate="breakfast-hearty-title">🍳 Hearty Plates</h3>
                     <div class="space-y-4">
                         <div class="flex justify-between items-center p-4 bg-cream/50 rounded-2xl">
                             <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">Eggs, Bacon & Toast</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Classic breakfast done right</p>
-                            </div>
-                            <span class="font-casual text-xl text-pineapple font-bold">180฿</span>
-                        </div>
-                        
-                        <div class="flex justify-between items-center p-4 bg-cream/50 rounded-2xl">
-                            <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">Tropical Omelette</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Fluffy eggs with local flavors</p>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="breakfast-eggs-bacon-name">Eggs, Bacon & Toast</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="breakfast-eggs-bacon-desc">Classic breakfast done right
+                                </p>
                             </div>
                             <span class="font-casual text-xl text-pineapple font-bold">150฿</span>
                         </div>
-                        
+
                         <div class="flex justify-between items-center p-4 bg-cream/50 rounded-2xl">
                             <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">Muesli & Yogurt</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Fresh granola & creamy yogurt</p>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="breakfast-omelette-name">Tropical Omelette</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="breakfast-omelette-desc">Fluffy eggs with local flavors
+                                </p>
                             </div>
-                            <span class="font-casual text-xl text-pineapple font-bold">160฿</span>
+                            <span class="font-casual text-xl text-pineapple font-bold">150฿</span>
+                        </div>
+
+                        <div class="flex justify-between items-center p-4 bg-cream/50 rounded-2xl">
+                            <div>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="breakfast-muesli-name">Muesli & Yogurt</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="breakfast-muesli-desc">Fresh granola & creamy yogurt
+                                </p>
+                            </div>
+                            <span class="font-casual text-xl text-pineapple font-bold">100฿</span>
                         </div>
                     </div>
                 </div>
-                
-                <div class="bg-white/70 p-8 rounded-3xl shadow-lg border-2 border-coral-pink/30 slide-right glass-effect">
-                    <h3 class="font-surf text-3xl text-coconut-brown mb-6 text-center">🥞 Sweet Treats</h3>
+
+                <div
+                    class="bg-white/70 p-8 rounded-3xl shadow-lg border-2 border-coral-pink/30 slide-right glass-effect">
+                    <h3 class="font-surf text-3xl text-coconut-brown mb-6 text-center" data-translate="breakfast-sweet-title">🥞 Sweet Treats</h3>
                     <div class="space-y-4">
                         <div class="flex justify-between items-center p-4 bg-cream/50 rounded-2xl">
                             <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">French Toast & Bacon</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Golden & crispy perfection</p>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="breakfast-french-toast-name">French Toast & Bacon</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="breakfast-french-toast-desc">Golden & crispy perfection</p>
                             </div>
                             <span class="font-casual text-xl text-coral-pink font-bold">110฿</span>
                         </div>
-                        
+
                         <div class="flex justify-between items-center p-4 bg-cream/50 rounded-2xl">
                             <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">Waffle & Ice Cream</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Crispy waffle with vanilla ice cream</p>
-                            </div>
-                            <span class="font-casual text-xl text-coral-pink font-bold">130฿</span>
-                        </div>
-                        
-                        <div class="flex justify-between items-center p-4 bg-cream/50 rounded-2xl">
-                            <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">Croissant & Bacon</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Buttery croissant with crispy bacon</p>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="breakfast-waffle-name">Waffle & Ice Cream</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="breakfast-waffle-desc">Crispy waffle with vanilla ice
+                                    cream</p>
                             </div>
                             <span class="font-casual text-xl text-coral-pink font-bold">80฿</span>
+                        </div>
+
+                        <div class="flex justify-between items-center p-4 bg-cream/50 rounded-2xl">
+                            <div>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="breakfast-croissant-name">Croissant & Bacon</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="breakfast-croissant-desc">Buttery croissant with crispy
+                                    bacon</p>
+                            </div>
+                            <span class="font-casual text-xl text-coral-pink font-bold">100฿</span>
                         </div>
                     </div>
                 </div>
@@ -788,100 +569,112 @@
             <div class="text-center mb-16 relative">
                 <div class="absolute -top-5 left-1/3 text-4xl doodle-sun opacity-40">☕</div>
                 <div class="absolute -top-3 right-1/3 text-3xl doodle-fruit opacity-40">🫘</div>
-                
-                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4">
+
+                <h2 class="font-surf text-5xl md:text-6xl text-coconut-brown mb-4" data-translate="coffee-title">
                     Coffee & More
                 </h2>
-                <p class="font-casual text-2xl text-vintage-brown/70">
+                <p class="font-casual text-2xl text-vintage-brown/70" data-translate="coffee-subtitle">
                     Fuel your island adventures ⚡
                 </p>
             </div>
-            
+
             <div class="grid lg:grid-cols-2 gap-12">
                 <!-- Coffee -->
-                <div class="bg-gradient-to-br from-coconut-brown/10 to-vintage-brown/10 p-8 rounded-3xl shadow-lg slide-left">
-                    <h3 class="font-surf text-3xl text-coconut-brown mb-6 text-center">☕ Coffee Vibes</h3>
-                    
+                <div
+                    class="bg-gradient-to-br from-coconut-brown/10 to-vintage-brown/10 p-8 rounded-3xl shadow-lg slide-left">
+                    <h3 class="font-surf text-3xl text-coconut-brown mb-6 text-center" data-translate="coffee-vibes-title">☕ Coffee Vibes</h3>
+
                     <!-- Featured Drinks with Images -->
                     <div class="mb-8">
-                        <h4 class="font-casual text-xl text-coconut-brown mb-4 text-center">Our Signature Drinks 📸</h4>
+                        <h4 class="font-casual text-xl text-coconut-brown mb-4 text-center" data-translate="coffee-signature-title">Our Signature Drinks 📸</h4>
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                            <div class="group bg-white/70 p-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 zoom-in">
+                            <div
+                                class="group bg-white/70 p-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 zoom-in">
                                 <div class="aspect-square rounded-xl overflow-hidden mb-3">
-                                    <img src="assets/products/caramel.jpg" alt="Caramel Macchiato" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+                                    <img src="assets/products/caramel.jpg" alt="Caramel Macchiato"
+                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy">
                                 </div>
-                                <h5 class="font-casual text-lg text-coconut-brown text-center">Caramel Macchiato</h5>
-                                <p class="font-handwritten text-xs text-vintage-brown/70 text-center">Sweet & indulgent</p>
+                                <h5 class="font-casual text-lg text-coconut-brown text-center" data-translate="coffee-caramel-name">Caramel Macchiato</h5>
+                                <p class="font-handwritten text-xs text-vintage-brown/70 text-center" data-translate="coffee-caramel-desc">Sweet & indulgent
+                                </p>
                             </div>
-                            
-                            <div class="group bg-white/70 p-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 zoom-in">
+
+                            <div
+                                class="group bg-white/70 p-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 zoom-in">
                                 <div class="aspect-square rounded-xl overflow-hidden mb-3">
-                                    <img src="assets/products/late.jpg" alt="Iced Latte" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+                                    <img src="assets/products/late.jpg" alt="Iced Latte"
+                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy">
                                 </div>
-                                <h5 class="font-casual text-lg text-coconut-brown text-center">Iced Latte</h5>
-                                <p class="font-handwritten text-xs text-vintage-brown/70 text-center">Cool & creamy</p>
+                                <h5 class="font-casual text-lg text-coconut-brown text-center" data-translate="coffee-iced-latte-name">Iced Latte</h5>
+                                <p class="font-handwritten text-xs text-vintage-brown/70 text-center" data-translate="coffee-iced-latte-desc">Cool & creamy</p>
                             </div>
-                            
-                            <div class="group bg-white/70 p-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 zoom-in">
+
+                            <div
+                                class="group bg-white/70 p-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1 zoom-in">
                                 <div class="aspect-square rounded-xl overflow-hidden mb-3">
-                                    <img src="assets/products/lemon.jpg" alt="Honey Lemon Tea" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+                                    <img src="assets/products/lemon.jpg" alt="Honey Lemon Tea"
+                                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                        loading="lazy">
                                 </div>
-                                <h5 class="font-casual text-lg text-coconut-brown text-center">Honey Lemon Tea</h5>
-                                <p class="font-handwritten text-xs text-vintage-brown/70 text-center">Refreshing & zesty</p>
+                                <h5 class="font-casual text-lg text-coconut-brown text-center" data-translate="coffee-honey-lemon-name">Honey Lemon Tea</h5>
+                                <p class="font-handwritten text-xs text-vintage-brown/70 text-center" data-translate="coffee-honey-lemon-desc">Refreshing & zesty
+                                </p>
                             </div>
                         </div>
                     </div>
-                    
+
                     <div class="grid grid-cols-2 gap-4">
                         <div class="text-center p-4 bg-white/50 rounded-2xl">
-                            <h4 class="font-casual text-lg text-coconut-brown">Espresso</h4>
-                            <p class="font-handwritten text-xs text-vintage-brown/70">Strong & bold</p>
-                            <span class="font-casual text-lg text-coconut-brown font-bold">60/80฿</span>
+                            <h4 class="font-casual text-lg text-coconut-brown" data-translate="coffee-espresso-name">Espresso</h4>
+                            <p class="font-handwritten text-xs text-vintage-brown/70" data-translate="coffee-espresso-desc">Strong & bold</p>
+                            <span class="font-casual text-lg text-coconut-brown font-bold">60฿</span>
                         </div>
                         <div class="text-center p-4 bg-white/50 rounded-2xl">
-                            <h4 class="font-casual text-lg text-coconut-brown">Latte</h4>
-                            <p class="font-handwritten text-xs text-vintage-brown/70">Smooth & creamy</p>
-                            <span class="font-casual text-lg text-coconut-brown font-bold">110฿</span>
+                            <h4 class="font-casual text-lg text-coconut-brown" data-translate="coffee-latte-name">Latte</h4>
+                            <p class="font-handwritten text-xs text-vintage-brown/70" data-translate="coffee-latte-desc">Smooth & creamy</p>
+                            <span class="font-casual text-lg text-coconut-brown font-bold">80฿</span>
                         </div>
                         <div class="text-center p-4 bg-white/50 rounded-2xl">
-                            <h4 class="font-casual text-lg text-coconut-brown">Cappuccino</h4>
-                            <p class="font-handwritten text-xs text-vintage-brown/70">Foamy perfection</p>
-                            <span class="font-casual text-lg text-coconut-brown font-bold">100฿</span>
+                            <h4 class="font-casual text-lg text-coconut-brown" data-translate="coffee-cappuccino-name">Cappuccino</h4>
+                            <p class="font-handwritten text-xs text-vintage-brown/70" data-translate="coffee-cappuccino-desc">Foamy perfection</p>
+                            <span class="font-casual text-lg text-coconut-brown font-bold">80฿</span>
                         </div>
                         <div class="text-center p-4 bg-white/50 rounded-2xl">
-                            <h4 class="font-casual text-lg text-coconut-brown">Cold Brew</h4>
-                            <p class="font-handwritten text-xs text-vintage-brown/70">Chill & smooth</p>
-                            <span class="font-casual text-lg text-coconut-brown font-bold">100฿</span>
+                            <h4 class="font-casual text-lg text-coconut-brown" data-translate="coffee-cold-brew-name">Cold Brew</h4>
+                            <p class="font-handwritten text-xs text-vintage-brown/70" data-translate="coffee-cold-brew-desc">Chill & smooth</p>
+                            <span class="font-casual text-lg text-coconut-brown font-bold">60฿</span>
                         </div>
                     </div>
                 </div>
-                
+
                 <!-- Non-Coffee -->
                 <div class="bg-gradient-to-br from-ocean-blue/10 to-surf-teal/10 p-8 rounded-3xl shadow-lg slide-right">
-                    <h3 class="font-surf text-3xl text-coconut-brown mb-6 text-center">🥤 Chill Drinks</h3>
+                    <h3 class="font-surf text-3xl text-coconut-brown mb-6 text-center" data-translate="coffee-chill-title">🥤 Chill Drinks</h3>
                     <div class="space-y-4">
                         <div class="flex justify-between items-center p-4 bg-white/50 rounded-2xl">
                             <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">Fresh Orange Juice</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Squeezed daily</p>
-                            </div>
-                            <span class="font-casual text-xl text-ocean-blue font-bold">90฿</span>
-                        </div>
-                        
-                        <div class="flex justify-between items-center p-4 bg-white/50 rounded-2xl">
-                            <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">Iced Coffee</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Perfect for hot days</p>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="coffee-orange-juice-name">Fresh Orange Juice</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="coffee-orange-juice-desc">Squeezed daily</p>
                             </div>
                             <span class="font-casual text-xl text-ocean-blue font-bold">80฿</span>
                         </div>
-                        
+
                         <div class="flex justify-between items-center p-4 bg-white/50 rounded-2xl">
                             <div>
-                                <h4 class="font-casual text-lg text-coconut-brown">Dirty Chai</h4>
-                                <p class="font-handwritten text-sm text-vintage-brown/70">Spiced chai with espresso</p>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="coffee-iced-coffee-name">Iced Coffee</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="coffee-iced-coffee-desc">Perfect for hot days</p>
                             </div>
-                            <span class="font-casual text-xl text-ocean-blue font-bold">130฿</span>
+                            <span class="font-casual text-xl text-ocean-blue font-bold">60฿</span>
+                        </div>
+
+                        <div class="flex justify-between items-center p-4 bg-white/50 rounded-2xl">
+                            <div>
+                                <h4 class="font-casual text-lg text-coconut-brown" data-translate="coffee-dirty-chai-name">Dirty Chai</h4>
+                                <p class="font-handwritten text-sm text-vintage-brown/70" data-translate="coffee-dirty-chai-desc">Spiced chai with espresso</p>
+                            </div>
+                            <span class="font-casual text-xl text-ocean-blue font-bold">100฿</span>
                         </div>
                     </div>
                 </div>
@@ -899,76 +692,72 @@
                     <p class="font-casual text-lg opacity-80">ซัน เชสเซอร์ คาเฟ่</p>
                 </div>
             </div>
-            
+
             <div class="grid md:grid-cols-3 gap-8 mb-8">
                 <div>
-                    <h4 class="font-casual text-xl mb-3">📍 Find Us</h4>
+                    <h4 class="font-casual text-xl mb-3" data-translate="footer-find-us">📍 Find Us</h4>
                     <p class="font-handwritten opacity-80">M3H6+2MF Thong Sai Rd Ban Tai</p>
                     <p class="font-handwritten opacity-80">Koh Pha-Ngan, Thailand</p>
                 </div>
-                
+
                 <div>
-                    <h4 class="font-casual text-xl mb-3">📞 Call Us</h4>
+                    <h4 class="font-casual text-xl mb-3" data-translate="footer-call-us">📞 Call Us</h4>
                     <p class="font-handwritten opacity-80">+66 81 319 3879</p>
                 </div>
-                
+
                 <div>
-                    <h4 class="font-casual text-xl mb-3">⏰ Hours</h4>
-                    <p class="font-handwritten opacity-80">Daily 6AM - 10PM</p>
-                    <p class="font-handwritten text-sm opacity-70">Perfect for sunrise & sunset! 🌅</p>
+                    <h4 class="font-casual text-xl mb-3" data-translate="footer-hours">⏰ Hours</h4>
+                    <p class="font-handwritten opacity-80" data-translate="footer-hours-time">Daily 6AM - 10PM</p>
+                    <p class="font-handwritten text-sm opacity-70" data-translate="footer-hours-desc">Perfect for sunrise & sunset! 🌅</p>
                 </div>
             </div>
-            
+
             <!-- Social Media Links -->
             <div class="mb-8">
-                <h4 class="font-surf text-2xl text-cream mb-6">Follow Our Island Adventures! 📱</h4>
+                <h4 class="font-surf text-2xl text-cream mb-6" data-translate="footer-social-title">Follow Our Island Adventures! 📱</h4>
                 <div class="flex justify-center gap-6 flex-wrap">
-                    <a href="https://www.instagram.com/sun.chasers.cafe?igsh=MXdlZXd2YWJqYXBuOA%3D%3D&utm_source=qr" 
-                       target="_blank" 
-                       rel="noopener noreferrer"
-                       class="bg-gradient-to-r from-coral-pink to-sunset-orange hover:from-coral-pink/80 hover:to-sunset-orange/80 text-white px-6 py-3 rounded-full font-casual text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 flex items-center gap-2">
+                    <a href="https://www.instagram.com/sun.chasers.cafe?igsh=MXdlZXd2YWJqYXBuOA%3D%3D&utm_source=qr"
+                        target="_blank" rel="noopener noreferrer"
+                        class="bg-gradient-to-r from-coral-pink to-sunset-orange hover:from-coral-pink/80 hover:to-sunset-orange/80 text-white px-6 py-3 rounded-full font-casual text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 flex items-center gap-2">
                         📸 Instagram
                     </a>
-                    
-                    <a href="https://www.tiktok.com/@sunchaserscafe?_t=ZS-8yXTdYh5eOF&_r=1" 
-                       target="_blank" 
-                       rel="noopener noreferrer"
-                       class="bg-gradient-to-r from-vintage-brown to-coconut-brown hover:from-vintage-brown/80 hover:to-coconut-brown/80 text-white px-6 py-3 rounded-full font-casual text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 flex items-center gap-2">
+
+                    <a href="https://www.tiktok.com/@sunchaserscafe?_t=ZS-8yXTdYh5eOF&_r=1" target="_blank"
+                        rel="noopener noreferrer"
+                        class="bg-gradient-to-r from-vintage-brown to-coconut-brown hover:from-vintage-brown/80 hover:to-coconut-brown/80 text-white px-6 py-3 rounded-full font-casual text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 flex items-center gap-2">
                         🎵 TikTok
                     </a>
-                    
-                    <a href="https://www.facebook.com/share/18UCCAzwyo/?mibextid=wwXIfr" 
-                       target="_blank" 
-                       rel="noopener noreferrer"
-                       class="bg-gradient-to-r from-ocean-blue to-surf-teal hover:from-ocean-blue/80 hover:to-surf-teal/80 text-white px-6 py-3 rounded-full font-casual text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 flex items-center gap-2">
+
+                    <a href="https://www.facebook.com/share/18UCCAzwyo/?mibextid=wwXIfr" target="_blank"
+                        rel="noopener noreferrer"
+                        class="bg-gradient-to-r from-ocean-blue to-surf-teal hover:from-ocean-blue/80 hover:to-surf-teal/80 text-white px-6 py-3 rounded-full font-casual text-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300 flex items-center gap-2">
                         👥 Facebook
                     </a>
                 </div>
                 <p class="font-handwritten text-sm opacity-70 mt-4">
-                    See our daily specials, beach vibes & happy customers! ✨
+                    <span data-translate="footer-social-desc">See our daily specials, beach vibes & happy customers! ✨</span>
                 </p>
             </div>
-            
+
             <div class="border-t border-cream/20 pt-6">
                 <p class="font-handwritten opacity-70">
-                    Made with ❤️ and lots of ☕ at Sun Chasers' Cafe • Come chase the sun with us! 🌴
+                    <span data-translate="footer-tagline">Made with ❤️ and lots of ☕ at Sun Chasers' Cafe • Come chase the sun with us! 🌴</span>
                 </p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
-    
+
     <script>
         // Apple-style animations avec Intersection Observer
-        document.addEventListener('DOMContentLoaded', function() {
+        document.addEventListener('DOMContentLoaded', function () {
             // Configuration de l'observer pour animations au scroll
             const observerOptions = {
                 threshold: 0.1,
                 rootMargin: '0px 0px -100px 0px'
             };
 
-            const observer = new IntersectionObserver(function(entries) {
+            const observer = new IntersectionObserver(function (entries) {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
                         entry.target.classList.add('animate');
@@ -990,11 +779,11 @@
                 const scrolled = window.pageYOffset;
                 const rate = scrolled * -0.5;
                 const heroSection = document.querySelector('.hero-gradient');
-                
+
                 if (heroSection) {
                     heroSection.style.transform = `translateY(${rate}px)`;
                 }
-                
+
                 // Parallax pour les blobs morphing
                 const blobs = document.querySelectorAll('.morphing-blob');
                 blobs.forEach((blob, index) => {
@@ -1002,7 +791,7 @@
                     const yPos = scrolled * speed;
                     blob.style.transform = `translateY(${yPos}px)`;
                 });
-                
+
                 ticking = false;
             }
 
@@ -1026,12 +815,12 @@
             // Effet de hover premium sur les cartes
             const cards = document.querySelectorAll('.glass-effect');
             cards.forEach(card => {
-                card.addEventListener('mouseenter', function() {
+                card.addEventListener('mouseenter', function () {
                     this.style.transform = 'translateY(-20px) scale(1.02) rotateY(5deg)';
                     this.style.boxShadow = '0 25px 50px rgba(0, 0, 0, 0.2)';
                 });
-                
-                card.addEventListener('mouseleave', function() {
+
+                card.addEventListener('mouseleave', function () {
                     this.style.transform = 'translateY(0) scale(1) rotateY(0deg)';
                     this.style.boxShadow = '0 8px 32px rgba(0, 0, 0, 0.1)';
                 });
@@ -1040,13 +829,13 @@
             // Smooth scroll premium avec easing
             const links = document.querySelectorAll('a[href^="#"]');
             links.forEach(link => {
-                link.addEventListener('click', function(e) {
+                link.addEventListener('click', function (e) {
                     e.preventDefault();
                     const target = document.querySelector(this.getAttribute('href'));
                     if (target) {
                         const headerHeight = document.querySelector('header').offsetHeight;
                         const targetPosition = target.offsetTop - headerHeight;
-                        
+
                         // Smooth scroll avec easing custom
                         window.scrollTo({
                             top: targetPosition,
@@ -1059,11 +848,11 @@
             // Animation du menu hamburger (style Apple)
             const hamburger = document.querySelector('.hamburger');
             const mobileMenu = document.querySelector('.mobile-menu');
-            
+
             if (hamburger && mobileMenu) {
-                hamburger.addEventListener('click', function() {
+                hamburger.addEventListener('click', function () {
                     const isOpen = !mobileMenu.classList.contains('hidden');
-                    
+
                     if (isOpen) {
                         // Fermer le menu
                         mobileMenu.style.transform = 'translateY(-20px)';
@@ -1076,7 +865,7 @@
                         mobileMenu.classList.remove('hidden');
                         mobileMenu.style.transform = 'translateY(-20px)';
                         mobileMenu.style.opacity = '0';
-                        
+
                         // Animation d'entrée
                         requestAnimationFrame(() => {
                             mobileMenu.style.transition = 'all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
@@ -1084,7 +873,7 @@
                             mobileMenu.style.opacity = '1';
                         });
                     }
-                    
+
                     // Animation du hamburger
                     const spans = hamburger.querySelectorAll('span');
                     spans.forEach((span, index) => {
@@ -1100,5 +889,436 @@
             }
         });
     </script>
+
+    <script>
+        // Translations object
+        const translations = {
+            en: {
+                // Header
+                'cafe-name': 'Sun Chasers\' Cafe',
+                'cafe-name-thai': 'ซัน เชสเซอร์ คาเฟ่',
+                'nav-cocktails': '🍹 Cocktails',
+                'nav-smoothies': '🥤 Smoothies',
+                'nav-gallery': '📸 Gallery',
+                'nav-breakfast': '🥞 Breakfast',
+                'nav-coffee': '☕ Coffee',
+
+                // Hero section
+                'hero-title': 'Welcome to Paradise',
+                'hero-subtitle': 'Where every sip feels like vacation ✨',
+                'hero-description': 'Chill vibes, fresh drinks & good food in our laid-back beach café. Perfect spot for backpackers, surfers & anyone chasing the sun! 🌴',
+                'btn-cocktails': '🍹 Tropical Cocktails',
+                'btn-smoothies': '🥤 Fresh Smoothies',
+
+                // About section
+                'about-title': 'Our Vibe 🌊',
+                'about-text1': 'Located on beautiful Thong Sai Road in Ban Tai, we\'re your go-to spot for amazing coffee, fresh smoothies, and chill island vibes.',
+                'about-text2': 'Whether you\'re starting your day with breakfast, cooling down with a smoothie, or watching the sunset with a cocktail - we\'ve got you covered! 🌅',
+                'contact-title': 'Come Hang With Us! 📍',
+
+                // Sections
+                'cocktails-title': 'Tropical Cocktails',
+                'cocktails-subtitle': 'Sunset-worthy sips & island vibes 🌅',
+                'smoothies-title': 'Fresh Smoothies',
+                'smoothies-subtitle': 'Tropical fruits blended to perfection 🌿',
+                'gallery-title': 'Gallery',
+                'gallery-subtitle': 'Taste the beauty & share the vibes 📱',
+                'breakfast-title': 'Breakfast & Brunch',
+                'breakfast-subtitle': 'Start your day the island way 🌺',
+                'coffee-title': 'Coffee & More',
+                'coffee-subtitle': 'Fuel your island adventures ⚡',
+
+                // About section details
+                'about-feature-1': 'Surfer & Backpacker Friendly',
+                'about-feature-2': 'Fresh Local Ingredients', 
+                'about-feature-3': 'Chill Beach Atmosphere',
+                'about-map-title': 'Find Us on the Map 🗺️',
+                'about-map-desc': '🏄‍♂️ Just a short walk from the beach! Perfect spot to fuel up before or after your adventures 🌊',
+                'about-map-button': '📍 Open in Google Maps',
+
+                // Cocktails
+                'cocktail-1-name': 'Tropical Paradise',
+                'cocktail-1-desc': 'Rum, pineapple, coconut & lime - pure island magic!',
+                'cocktail-2-name': 'Coconut Mojito',
+                'cocktail-2-desc': 'Fresh mint, lime, coconut water & white rum',
+                'cocktail-3-name': 'Sunset Punch',
+                'cocktail-3-desc': 'Passion fruit, mango, vodka & a splash of sunshine',
+
+                // Smoothies
+                'smoothie-pineapple-name': 'Pineapple Power',
+                'smoothie-pineapple-desc': 'Fresh pineapple & coconut',
+                'smoothie-berry-name': 'Berry Bliss',
+                'smoothie-berry-desc': 'Strawberry & pineapple',
+                'smoothie-mango-name': 'Mango Magic',
+                'smoothie-mango-desc': 'Fresh mango smoothie',
+                'smoothie-ocean-name': 'Ocean Bowl',
+                'smoothie-ocean-desc': 'Acai bowl with fruits',
+
+                // Gallery
+                'gallery-caramel-name': 'Caramel Macchiato',
+                'gallery-caramel-desc': 'Sweet layers of coffee perfection ☕',
+                'gallery-latte-name': 'Iced Latte',
+                'gallery-latte-desc': 'Cool coffee bliss for hot island days 🧊',
+                'gallery-honey-lemon-name': 'Honey Lemon Tea',
+                'gallery-honey-lemon-desc': 'Refreshing citrus with a tropical twist 🍋',
+                'gallery-beach-vibes-name': 'Beach Vibes',
+                'gallery-beach-vibes-desc': 'Perfect spot for your morning coffee ritual',
+                'gallery-sunrise-name': 'Sunrise Sessions',
+                'gallery-sunrise-desc': 'Start your day with the island\'s best coffee',
+                'gallery-island-life-name': 'Island Life',
+                'gallery-island-life-desc': 'Where every moment feels like vacation',
+                'gallery-social-title': 'Share Your Sun Chasers\' Moment! 📱',
+                'gallery-social-desc': 'Tag us @sun.chasers.cafe in your photos and become part of our tropical family! 🌺',
+                'gallery-hashtag-1': '#SunChasersCafe',
+                'gallery-hashtag-2': '#KohPhanganCoffee',
+                'gallery-hashtag-3': '#IslandVibes',
+
+                // Breakfast
+                'breakfast-hearty-title': '🍳 Hearty Plates',
+                'breakfast-eggs-bacon-name': 'Eggs, Bacon & Toast',
+                'breakfast-eggs-bacon-desc': 'Classic breakfast done right',
+                'breakfast-omelette-name': 'Tropical Omelette',
+                'breakfast-omelette-desc': 'Fluffy eggs with local flavors',
+                'breakfast-muesli-name': 'Muesli & Yogurt',
+                'breakfast-muesli-desc': 'Fresh granola & creamy yogurt',
+                'breakfast-sweet-title': '🥞 Sweet Treats',
+                'breakfast-french-toast-name': 'French Toast & Bacon',
+                'breakfast-french-toast-desc': 'Golden & crispy perfection',
+                'breakfast-waffle-name': 'Waffle & Ice Cream',
+                'breakfast-waffle-desc': 'Crispy waffle with vanilla ice cream',
+                'breakfast-croissant-name': 'Croissant & Bacon',
+                'breakfast-croissant-desc': 'Buttery croissant with crispy bacon',
+
+                // Coffee
+                'coffee-vibes-title': '☕ Coffee Vibes',
+                'coffee-signature-title': 'Our Signature Drinks 📸',
+                'coffee-caramel-name': 'Caramel Macchiato',
+                'coffee-caramel-desc': 'Sweet & indulgent',
+                'coffee-iced-latte-name': 'Iced Latte',
+                'coffee-iced-latte-desc': 'Cool & creamy',
+                'coffee-honey-lemon-name': 'Honey Lemon Tea',
+                'coffee-honey-lemon-desc': 'Refreshing & zesty',
+                'coffee-espresso-name': 'Espresso',
+                'coffee-espresso-desc': 'Strong & bold',
+                'coffee-latte-name': 'Latte',
+                'coffee-latte-desc': 'Smooth & creamy',
+                'coffee-cappuccino-name': 'Cappuccino',
+                'coffee-cappuccino-desc': 'Foamy perfection',
+                'coffee-cold-brew-name': 'Cold Brew',
+                'coffee-cold-brew-desc': 'Chill & smooth',
+                'coffee-chill-title': '🥤 Chill Drinks',
+                'coffee-orange-juice-name': 'Fresh Orange Juice',
+                'coffee-orange-juice-desc': 'Squeezed daily',
+                'coffee-iced-coffee-name': 'Iced Coffee',
+                'coffee-iced-coffee-desc': 'Perfect for hot days',
+                'coffee-dirty-chai-name': 'Dirty Chai',
+                'coffee-dirty-chai-desc': 'Spiced chai with espresso',
+
+                // Footer
+                'footer-find-us': '📍 Find Us',
+                'footer-call-us': '📞 Call Us',
+                'footer-hours': '⏰ Hours',
+                'footer-hours-time': 'Daily 9AM - 5PM',
+                'footer-hours-desc': 'Perfect for sunrise & sunset! 🌅',
+                'footer-social-title': 'Follow Our Island Adventures! 📱',
+                'footer-social-desc': 'See our daily specials, beach vibes & happy customers! ✨',
+                'footer-tagline': 'Made with ❤️ and lots of ☕ at Sun Chasers\' Cafe • Come chase the sun with us! 🌴'
+            },
+
+            th: {
+                // Header
+                'cafe-name': 'ซัน เชสเซอร์ คาเฟ่',
+                'cafe-name-thai': 'Sun Chasers\' Cafe',
+                'nav-cocktails': '🍹 ค็อกเทล',
+                'nav-smoothies': '🥤 สมูทตี้',
+                'nav-gallery': '📸 แกลเลอรี่',
+                'nav-breakfast': '🥞 อาหารเช้า',
+                'nav-coffee': '☕ กาแฟ',
+
+                // Hero section
+                'hero-title': 'ยินดีต้อนรับสู่สวรรค์',
+                'hero-subtitle': 'ที่ทุกการดื่มให้ความรู้สึกเหมือนวันหยุด ✨',
+                'hero-description': 'บรรยากาศสบายๆ เครื่องดื่มสดใหม่ และอาหารอร่อยในคาเฟ่ชายหาดของเรา เหมาะสำหรับนักเป้ นักท่องเที่ยว และทุกคนที่มาไล่ตามแสงแดด! 🌴',
+                'btn-cocktails': '🍹 ค็อกเทลเขตร้อน',
+                'btn-smoothies': '🥤 สมูทตี้สดใหม่',
+
+                // About section
+                'about-title': 'บรรยากาศของเรา 🌊',
+                'about-text1': 'ตั้งอยู่บนถนนทองใสที่สวยงามในบ้านใต้ เราเป็นจุดหมายปลายทางสำหรับกาแฟที่ยอดเยี่ยม สมูทตี้สดใหม่ และบรรยากาศเกาะที่ผ่อนคลาย',
+                'about-text2': 'ไม่ว่าคุณจะเริ่มต้นวันด้วยอาหารเช้า ดื่มสมูทตี้เย็นๆ หรือชมพระอาทิตย์ตกพร้อมค็อกเทล - เรามีทุกอย่างให้คุณ! 🌅',
+                'contact-title': 'มาแฮงเอาท์กับเรา! 📍',
+
+                // Sections
+                'cocktails-title': 'ค็อกเทลเขตร้อน',
+                'cocktails-subtitle': 'เครื่องดื่มสุดเจ๋งสำหรับชมพระอาทิตย์ตก 🌅',
+                'smoothies-title': 'สมูทตี้สดใหม่',
+                'smoothies-subtitle': 'ผลไม้เขตร้อนปั่นให้เป็นเครื่องดื่มสุดแสนอร่อย 🌿',
+                'gallery-title': 'แกลเลอรี่',
+                'gallery-subtitle': 'ลิ้มรสความงาม และแชร์บรรยากาศดีๆ 📱',
+                'breakfast-title': 'อาหารเช้าและบรันช์',
+                'breakfast-subtitle': 'เริ่มต้นวันแบบเกาะแก้ว 🌺',
+                'coffee-title': 'กาแฟและเครื่องดื่มอื่นๆ',
+                'coffee-subtitle': 'เติมพลังให้การผจญภัยบนเกาะ ⚡',
+
+                // About section details
+                'about-feature-1': 'เป็นมิตรกับนักเล่นเซิร์ฟและนักเป้',
+                'about-feature-2': 'วัตถุดิบท้องถิ่นสดใหม่',
+                'about-feature-3': 'บรรยากาศชายหาดสบายๆ',
+                'about-map-title': 'หาเราในแผนที่ 🗺️',
+                'about-map-desc': '🏄‍♂️ เดินไม่ไกลจากหาด! สถานที่ที่เหมาะสำหรับเติมพลังก่อนหรือหลังการผจญภัย 🌊',
+                'about-map-button': '📍 เปิดใน Google Maps',
+
+                // Cocktails
+                'cocktail-1-name': 'สวรรค์เขตร้อน',
+                'cocktail-1-desc': 'รัม สับปะรด มะพร้าว และมะนาว - เวทมนตร์แห่งเกาะที่แท้จริง!',
+                'cocktail-2-name': 'โมฮิโต้มะพร้าว',
+                'cocktail-2-desc': 'สะระแหน่สด มะนาว น้ำมะพร้าว และรัมขาว',
+                'cocktail-3-name': 'พันช์พระอาทิตย์ตก',
+                'cocktail-3-desc': 'เสาวรส มะม่วง วอดก้า และแสงแดดอันแสนหวาน',
+
+                // Smoothies
+                'smoothie-pineapple-name': 'พาวเวอร์สับปะรด',
+                'smoothie-pineapple-desc': 'สับปะรดสดและมะพร้าว',
+                'smoothie-berry-name': 'เบอร์รี่บลิส',
+                'smoothie-berry-desc': 'สตรอเบอร์รี่และสับปะรด',
+                'smoothie-mango-name': 'มะม่วงมหัศจรรย์',
+                'smoothie-mango-desc': 'สมูทตี้มะม่วงสดใหม่',
+                'smoothie-ocean-name': 'โอเชียนโบว์ล',
+                'smoothie-ocean-desc': 'อาซาอิโบว์ลกับผลไม้',
+
+                // Gallery
+                'gallery-caramel-name': 'คาราเมลแมคคิอาโต้',
+                'gallery-caramel-desc': 'ชั้นหวานของกาแฟที่สมบูรณ์แบบ ☕',
+                'gallery-latte-name': 'ไอซ์ลาเต้',
+                'gallery-latte-desc': 'ความสุขกาแฟเย็นสำหรับวันร้อนบนเกาะ 🧊',
+                'gallery-honey-lemon-name': 'ชาน้ำผึ้งมะนาว',
+                'gallery-honey-lemon-desc': 'ซิตรัสสดชื่นพร้อมสัมผัสเขตร้อน 🍋',
+                'gallery-beach-vibes-name': 'บรรยากาศชายหาด',
+                'gallery-beach-vibes-desc': 'สถานที่ที่เหมาะสำหรับพิธีกรรมกาแฟยามเช้า',
+                'gallery-sunrise-name': 'เซสชั่นพระอาทิตย์ขึ้น',
+                'gallery-sunrise-desc': 'เริ่มต้นวันด้วยกาแฟที่ดีที่สุดของเกาะ',
+                'gallery-island-life-name': 'ชีวิตเกาะ',
+                'gallery-island-life-desc': 'ที่ซึ่งทุกช่วงเวลารู้สึกเหมือนวันหยุด',
+                'gallery-social-title': 'แชร์ช่วงเวลาซัน เชสเซอร์ของคุณ! 📱',
+                'gallery-social-desc': 'แท็กเรา @sun.chasers.cafe ในรูปภาพของคุณและเป็นส่วนหนึ่งของครอบครัวเขตร้อนของเรา! 🌺',
+                'gallery-hashtag-1': '#SunChasersCafe',
+                'gallery-hashtag-2': '#KohPhanganCoffee',
+                'gallery-hashtag-3': '#IslandVibes',
+
+                // Breakfast
+                'breakfast-hearty-title': '🍳 จานหนักหน่วง',
+                'breakfast-eggs-bacon-name': 'ไข่ เบคอน และขนมปัง',
+                'breakfast-eggs-bacon-desc': 'อาหารเช้าคลาสสิกที่ทำได้ถูกต้อง',
+                'breakfast-omelette-name': 'ออมเล็ตเขตร้อน',
+                'breakfast-omelette-desc': 'ไข่ฟูพร้อมรสชาติท้องถิ่น',
+                'breakfast-muesli-name': 'มูสลี่และโยเกิร์ต',
+                'breakfast-muesli-desc': 'กราโนลาสดและโยเกิร์ตครีมมี่',
+                'breakfast-sweet-title': '🥞 ของหวาน',
+                'breakfast-french-toast-name': 'เฟรนช์โทสต์และเบคอน',
+                'breakfast-french-toast-desc': 'ความสมบูรณ์แบบสีทองและกรอบ',
+                'breakfast-waffle-name': 'วาฟเฟิลและไอศกรีม',
+                'breakfast-waffle-desc': 'วาฟเฟิลกรอบพร้อมไอศกรีมวานิลลา',
+                'breakfast-croissant-name': 'ครัวซองต์และเบคอน',
+                'breakfast-croissant-desc': 'ครัวซองต์เนยพร้อมเบคอนกรอบ',
+
+                // Coffee
+                'coffee-vibes-title': '☕ บรรยากาศกาแฟ',
+                'coffee-signature-title': 'เครื่องดื่มซิกเนเจอร์ของเรา 📸',
+                'coffee-caramel-name': 'คาราเมลแมคคิอาโต้',
+                'coffee-caramel-desc': 'หวานและฟุ่มเฟือย',
+                'coffee-iced-latte-name': 'ไอซ์ลาเต้',
+                'coffee-iced-latte-desc': 'เย็นและครีมมี่',
+                'coffee-honey-lemon-name': 'ชาน้ำผึ้งมะนาว',
+                'coffee-honey-lemon-desc': 'สดชื่นและเปรี้ยว',
+                'coffee-espresso-name': 'เอสเปรสโซ่',
+                'coffee-espresso-desc': 'แข็งแกร่งและกล้าหาญ',
+                'coffee-latte-name': 'ลาเต้',
+                'coffee-latte-desc': 'นุ่มและครีมมี่',
+                'coffee-cappuccino-name': 'คาปูชิโน่',
+                'coffee-cappuccino-desc': 'ความสมบูรณ์แบบโฟมมี่',
+                'coffee-cold-brew-name': 'โคลด์บรู',
+                'coffee-cold-brew-desc': 'เย็นและนุ่ม',
+                'coffee-chill-title': '🥤 เครื่องดื่มเย็น',
+                'coffee-orange-juice-name': 'น้ำส้มคั้นสด',
+                'coffee-orange-juice-desc': 'คั้นทุกวัน',
+                'coffee-iced-coffee-name': 'กาแฟเย็น',
+                'coffee-iced-coffee-desc': 'เหมาะสำหรับวันร้อน',
+                'coffee-dirty-chai-name': 'ดีร์ตี้ชาย',
+                'coffee-dirty-chai-desc': 'ชายเครื่องเทศพร้อมเอสเปรสโซ่',
+
+                // Footer
+                'footer-find-us': '📍 หาเรา',
+                'footer-call-us': '📞 โทรหาเรา',
+                'footer-hours': '⏰ เวลาเปิด',
+                'footer-hours-time': 'ทุกวัน 9:00 - 17:00 น.',
+                'footer-hours-desc': 'เหมาะสำหรับพระอาทิตย์ขึ้นและตก! 🌅',
+                'footer-social-title': 'ติดตามการผจญภัยบนเกาะของเรา! 📱',
+                'footer-social-desc': 'ดูเมนูพิเศษประจำวัน บรรยากาศชายหาด และลูกค้าที่มีความสุข! ✨',
+                'footer-tagline': 'สร้างขึ้นด้วย ❤️ และกาแฟเยอะๆ ที่ซัน เชสเซอร์ คาเฟ่ • มาไล่ตามแสงแดดกับเรา! 🌴'
+            },
+
+            my: {
+                // Header
+                'cafe-name': 'ဆန်း ချေဆာ့စ် ကဖေး',
+                'cafe-name-thai': 'Sun Chasers\' Cafe',
+                'nav-cocktails': '🍹 ကော့တေး',
+                'nav-smoothies': '🥤 သီလူးရည်',
+                'nav-gallery': '📸 ပုံများ',
+                'nav-breakfast': '🥞 နံနက်စာ',
+                'nav-coffee': '☕ ကော်ဖီ',
+
+                // Hero section
+                'hero-title': 'နတ်ဘုံသို့ ကြိုဆိုပါသည်',
+                'hero-subtitle': 'တိုက်တိုက်ဆိုင်ဆိုင် သောက်ရုံနဲ့ အားလပ်ရက်လို ခံစားရမယ် ✨',
+                'hero-description': 'စိတ်ချမ်းသာမှု၊ လတ်ဆတ်သော အချိုရည်များနှင့် ကောင်းမွန်သော အစားအစာများရှိသည့် ကမ်းခြေကဖေဆိုင်တွင်။ ခရီးသွားများ၊ လှိုင်းစီးသမားများနှင့် နေရောင်ရှာသူအားလုံးအတွက် ပြီးပြည့်စုံသောနေရာ! 🌴',
+                'btn-cocktails': '🍹 အပူပိုင်းကော့တေး',
+                'btn-smoothies': '🥤 လတ်ဆတ်သော သီလူးရည်',
+
+                // About section
+                'about-title': 'ကျွန်ုပ်တို့၏ ခံစားချက် 🌊',
+                'about-text1': 'ဘန်တိုင်းရှိ လှပသောထောင်ဆိုင်လမ်းတွင် တည်ရှိပြီး အံ့သြဖွယ်ကော်ဖီ၊ လတ်ဆတ်သောသီလူးရည်များနှင့် အေးချမ်းသောကျွန်းစိတ်ခံစားမှုအတွက် သင်၏ ရွေးချယ်မှုဖြစ်သည်။',
+                'about-text2': 'သင်သည် နံနက်စာဖြင့် နေ့ကို စတင်ခြင်း၊ သီလူးရည်ဖြင့် အေးမြသွားခြင်း သို့မဟုတ် ကော့တေးဖြင့် နေဝင်ချိန်ကို ကြည့်ခြင်းဖြစ်စေ - ကျွန်ုပ်တို့တွင် သင့်အတွက် အားလုံးရှိပါသည်! 🌅',
+                'contact-title': 'ကျွန်ုပ်တို့နှင့်အတူ လာလည်ပါ! 📍',
+
+                // Sections
+                'cocktails-title': 'အပူပိုင်းကော့တေးများ',
+                'cocktails-subtitle': 'နေဝင်ချိန်အတွက် ထိုက်တန်သော အရသာများ 🌅',
+                'smoothies-title': 'လတ်ဆတ်သော သီလူးရည်များ',
+                'smoothies-subtitle': 'အပူပိုင်းသီလူးများကို ပြီးပြည့်စုံစွာ ရောနှောထားသည် 🌿',
+                'gallery-title': 'ပုံများ',
+                'gallery-subtitle': 'အရသာနှင့် ခံစားမှုများကို မျှဝေပါ 📱',
+                'breakfast-title': 'နံနက်စာနှင့် ဘရန့်ချ်',
+                'breakfast-subtitle': 'ကျွန်းပုံစံဖြင့် သင့်နေ့ကို စတင်ပါ 🌺',
+                'coffee-title': 'ကော်ဖီနှင့် အခြားများ',
+                'coffee-subtitle': 'သင့်ကျွန်းစွန့်စားမှုများအတွက် စွမ်းအင်ဖြည့်ပါ ⚡',
+
+                // About section details
+                'about-feature-1': 'လှိုင်းစီးသမားများနှင့် ခရီးသွားများအတွက် ကောင်းမွန်',
+                'about-feature-2': 'လတ်ဆတ်သော ဒေသခံ ပါဝင်ပစ္စည်းများ',
+                'about-feature-3': 'အေးချမ်းသော ကမ်းခြေ ပတ်ဝန်းကျင်',
+                'about-map-title': 'မြေပုံတွင် ကျွန်ုပ်တို့ကို ရှာပါ 🗺️',
+                'about-map-desc': '🏄‍♂️ ကမ်းခြေမှ လမ်းလျှောက်ပြီး အနီးအနား! သင့်စွန့်စားမှုများမတိုင်မီ သို့မဟုတ် နောက်ပိုင်းတွင် စွမ်းအင်ဖြည့်ရန် ပြီးပြည့်စုံသောနေရာ 🌊',
+                'about-map-button': '📍 Google Maps တွင် ဖွင့်ပါ',
+
+                // Cocktails
+                'cocktail-1-name': 'အပူပိုင်း နတ်ဘုံ',
+                'cocktail-1-desc': 'ရမ်၊ နံနံသီး၊ အုန်းသီး နှင့် သံပုရာသီး - စင်ကြယ်သော ကျွန်းမှုန်လုံ!',
+                'cocktail-2-name': 'အုန်းသီး မိုဟီတို',
+                'cocktail-2-desc': 'လတ်ဆတ်သော ပူတီးနှား၊ သံပုရာသီး၊ အုန်းရည် နှင့် အဖြူရမ်',
+                'cocktail-3-name': 'နေဝင်ချိန် ပန်ချ်',
+                'cocktail-3-desc': 'စိတ်ကူးစိတ်သန်းသီး၊ သရက်သီး၊ ဗော့ဒ်ကာ နှင့် နေရောင်ခြည်တစ်စက်',
+
+                // Smoothies
+                'smoothie-pineapple-name': 'နံနံသီး ပါဝါ',
+                'smoothie-pineapple-desc': 'လတ်ဆတ်သော နံနံသီးနှင့် အုန်းသီး',
+                'smoothie-berry-name': 'ဘယ်ရီ ဘလစ်စ်',
+                'smoothie-berry-desc': 'စတော်ဘယ်ရီနှင့် နံနံသီး',
+                'smoothie-mango-name': 'သရက်သီး မှုန်းလုံ',
+                'smoothie-mango-desc': 'လတ်ဆတ်သော သရက်သီး သီလူးရည်',
+                'smoothie-ocean-name': 'သမုဒ္ဒရာ ပန်းကန်',
+                'smoothie-ocean-desc': 'အာစိုင်း ပန်းကန် နှင့် သီးများ',
+
+                // Gallery
+                'gallery-caramel-name': 'ကာရမဲလ် မက်ချာတို',
+                'gallery-caramel-desc': 'ကော်ဖီ ပြီးပြည့်စုံမှု၏ ချိုမြိန်သော အလွှာများ ☕',
+                'gallery-latte-name': 'ရေခဲ လက်တေး',
+                'gallery-latte-desc': 'ကျွန်း ပူပြင်းသောနေ့များအတွက် အေးချမ်းသော ကော်ဖီ ပျော်ရွှင်မှု 🧊',
+                'gallery-honey-lemon-name': 'ပျားရည် သံပုရာရွက် လက်ဖက်ရည်',
+                'gallery-honey-lemon-desc': 'အပူပိုင်း ရောနှောမှုနှင့် စိတ်လန်းဆန်းသော ဆစ်ထရပ် 🍋',
+                'gallery-beach-vibes-name': 'ကမ်းခြေ ခံစားမှုများ',
+                'gallery-beach-vibes-desc': 'သင့် နံနက်ပိုင်း ကော်ဖီ ရိုးရာအတွက် ပြီးပြည့်စုံသော နေရာ',
+                'gallery-sunrise-name': 'နေထွက် အစည်းအဝေးများ',
+                'gallery-sunrise-desc': 'ကျွန်း၏ အကောင်းဆုံး ကော်ဖီနှင့် သင့်နေ့ကို စတင်ပါ',
+                'gallery-island-life-name': 'ကျွန်း ဘဝ',
+                'gallery-island-life-desc': 'တိုက်တိုက်ဆိုင်ဆိုင် အားလပ်ရက်လို ခံစားရသော နေရာ',
+                'gallery-social-title': 'သင့် ဆန်း ချေဆာ့စ် အချိန်ကို မျှဝေပါ! 📱',
+                'gallery-social-desc': 'သင့်ဓာတ်ပုံများတွင် ကျွန်ုပ်တို့ကို @sun.chasers.cafe ဖြင့် တက်ဂ်လုပ်ပြီး ကျွန်ုပ်တို့၏ အပူပိုင်း မိသားစု၏ တစ်စိတ်တစ်ပိုင်း ဖြစ်ပါ! 🌺',
+                'gallery-hashtag-1': '#SunChasersCafe',
+                'gallery-hashtag-2': '#KohPhanganCoffee',
+                'gallery-hashtag-3': '#IslandVibes',
+
+                // Breakfast
+                'breakfast-hearty-title': '🍳 ခွန်အားပြည့် ပန်းကန်များ',
+                'breakfast-eggs-bacon-name': 'ကြက်ဥ၊ ဘေကွန်နှင့် ပေါင်မုန့်',
+                'breakfast-eggs-bacon-desc': 'မှန်ကန်စွာ ပြုလုပ်ထားသော ဂန္တဝင် နံနက်စာ',
+                'breakfast-omelette-name': 'အပူပိုင်း ဥမုန့်',
+                'breakfast-omelette-desc': 'ဒေသခံ အရသာများနှင့် ပွေ့သော ကြက်ဥများ',
+                'breakfast-muesli-name': 'မူဆလီနှင့် ဒိန်ချဥ်',
+                'breakfast-muesli-desc': 'လတ်ဆတ်သော ဂရာနိုလာနှင့် ကြွေးမုန့် ဒိန်ချဥ်',
+                'breakfast-sweet-title': '🥞 ချိုမြိန် အစားအစာများ',
+                'breakfast-french-toast-name': 'ပြင်သစ် ပေါင်မုန့်နှင့် ဘေကွန်',
+                'breakfast-french-toast-desc': 'ရွှေရောင်နှင့် ကြွပ်ရွတ်သော ပြီးပြည့်စုံမှု',
+                'breakfast-waffle-name': 'ဝက်ဖယ်နှင့် ရေခဲမုန့်',
+                'breakfast-waffle-desc': 'ဗာနီလာ ရေခဲမုန့်နှင့် ကြွပ်ရွတ်သော ဝက်ဖယ်',
+                'breakfast-croissant-name': 'ကရိုအင်ဆန့်နှင့် ဘေကွန်',
+                'breakfast-croissant-desc': 'ကြွပ်ရွတ်သော ဘေကွန်နှင့် ထောပတ် ကရိုအင်ဆန့်',
+
+                // Coffee
+                'coffee-vibes-title': '☕ ကော်ဖီ ခံစားမှုများ',
+                'coffee-signature-title': 'ကျွန်ုပ်တို့၏ လက်မှတ် အချိုရည်များ 📸',
+                'coffee-caramel-name': 'ကာရမဲလ် မက်ချာတို',
+                'coffee-caramel-desc': 'ချိုမြိန်နှင့် ဇိမ်ခံ',
+                'coffee-iced-latte-name': 'ရေခဲ လက်တေး',
+                'coffee-iced-latte-desc': 'အေးချမ်းနှင့် ကြွေးမုန့်',
+                'coffee-honey-lemon-name': 'ပျားရည် သံပုရာရွက် လက်ဖက်ရည်',
+                'coffee-honey-lemon-desc': 'စိတ်လန်းဆန်းနှင့် ချဉ်စပ်',
+                'coffee-espresso-name': 'အက်စ်ပရက်ဆို',
+                'coffee-espresso-desc': 'ခိုင်မာနှင့် ရဲရင့်',
+                'coffee-latte-name': 'လက်တေး',
+                'coffee-latte-desc': 'ချောမွေ့နှင့် ကြွေးမုန့်',
+                'coffee-cappuccino-name': 'ကပ်ပူချီနို',
+                'coffee-cappuccino-desc': 'အမြှုပ် ပြီးပြည့်စုံမှု',
+                'coffee-cold-brew-name': 'အေးအချိုရည်',
+                'coffee-cold-brew-desc': 'အေးချမ်းနှင့် ချောမွေ့',
+                'coffee-chill-title': '🥤 အေးချမ်း အချိုရည်များ',
+                'coffee-orange-juice-name': 'လတ်ဆတ်သော လိမ္မော်ရည်',
+                'coffee-orange-juice-desc': 'နေ့စဉ် ညှစ်ထားသော',
+                'coffee-iced-coffee-name': 'ရေခဲ ကော်ဖီ',
+                'coffee-iced-coffee-desc': 'ပူပြင်းသော နေ့များအတွက် ပြီးပြည့်စုံ',
+                'coffee-dirty-chai-name': 'ညစ်ပတ် ချိုင်း',
+                'coffee-dirty-chai-desc': 'အက်စ်ပရက်ဆိုနှင့် ခံတွင်းမွှေး ချိုင်း',
+
+                // Footer
+                'footer-find-us': '📍 ကျွန်ုပ်တို့ကို ရှာပါ',
+                'footer-call-us': '📞 ကျွန်ုပ်တို့ကို ခေါ်ပါ',
+                'footer-hours': '⏰ အချိန်',
+                'footer-hours-time': 'နေ့စဉ် မနက် ၉ နာရီမှ ညနေ ၅ နာရီ',
+                'footer-hours-desc': 'နေထွက်နှင့် နေဝင်အတွက် ပြီးပြည့်စုံ! 🌅',
+                'footer-social-title': 'ကျွန်ုပ်တို့၏ ကျွန်းစွန့်စားမှုများကို ဖောလိုပါ! 📱',
+                'footer-social-desc': 'ကျွန်ုပ်တို့၏ နေ့စဉ်အထူး၊ ကမ်းခြေခံစားမှုများနှင့် ပျော်ရွှင်သောဖောက်သည်များကို ကြည့်ပါ! ✨',
+                'footer-tagline': '❤️ နှင့် ကော်ဖီများစွာဖြင့် ဆန်း ချေဆာ့စ် ကဖေးတွင် ပြုလုပ်ထားသည် • ကျွန်ုပ်တို့နှင့်အတူ နေရောင်ကို လိုက်ပါ! 🌴'
+            }
+        };
+
+        // Translation function
+        function translatePage(language) {
+            const elements = document.querySelectorAll('[data-translate]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translate');
+                if (translations[language] && translations[language][key]) {
+                    element.textContent = translations[language][key];
+                }
+            });
+
+            // Save language preference
+            localStorage.setItem('preferred-language', language);
+        }
+
+        // Language selector event listener
+        document.addEventListener('DOMContentLoaded', function () {
+            const languageSelector = document.getElementById('language-selector');
+
+            // Load saved language preference
+            const savedLanguage = localStorage.getItem('preferred-language') || 'en';
+            languageSelector.value = savedLanguage;
+            translatePage(savedLanguage);
+
+            // Handle language change
+            languageSelector.addEventListener('change', function () {
+                translatePage(this.value);
+            });
+        });
+    </script>
 </body>
+
 </html>
